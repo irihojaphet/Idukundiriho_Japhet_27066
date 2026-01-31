@@ -3,5 +3,28 @@
  "http://java.sun.com/dtd/web-app_2_3.dtd" >
 
 <web-app>
-  <display-name>Archetype Created Web Application</display-name>
+  <display-name>auca_registration Web Application</display-name>
+  
+  <!-- Login Servlet Configuration -->
+  <servlet>
+    <servlet-name>LoginServlet</servlet-name>
+    <servlet-class>service.LoginServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+    <servlet-name>LoginServlet</servlet-name>
+    <url-pattern>/login</url-pattern>
+  </servlet-mapping>
+  
+  <!-- Redirect Servlet Configuration -->
+  <servlet>
+    <servlet-name>RedirectServlet</servlet-name>
+    <servlet-class>service.RedirectServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+    <servlet-name>RedirectServlet</servlet-name>
+    <url-pattern>/redirect</url-pattern>
+  </servlet-mapping>
+  
 </web-app>

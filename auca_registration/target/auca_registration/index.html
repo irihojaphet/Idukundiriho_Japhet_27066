@@ -1,5 +1,63 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servlet Assignments</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .assignment-links {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        a {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 18px;
+            transition: background-color 0.3s;
+        }
+        a:hover {
+            background-color: #45a049;
+        }
+        a.redirect-link {
+            background-color: #2196F3;
+        }
+        a.redirect-link:hover {
+            background-color: #0b7dda;
+        }
+    </style>
+</head>
 <body>
-<h2>Hello Japhet!</h2>
+    <div class="container">
+        <h1>Servlet Assignments</h1>
+        <div class="assignment-links">
+            <a href="login.html">Assignment 1: Login Servlet</a>
+            <a href="redirect.html" class="redirect-link">Assignment 2: Send Redirect</a>
+        </div>
+    </div>
 </body>
 </html>
